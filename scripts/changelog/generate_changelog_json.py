@@ -28,6 +28,8 @@ import requests
 import yaml
 from jsonschema import Draft202012Validator
 
+import utils.transport
+import utils.session
 APP_CONFIG = {
     "com.fsck.k9": {"app_dir": "app-k9mail", "build_type": "release"},
     "net.thunderbird.android": {"app_dir": "app-thunderbird", "build_type": "release"},
